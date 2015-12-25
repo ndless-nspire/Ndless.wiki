@@ -10,7 +10,7 @@ Setting up a development environment
 
 #### Option 1: Build and install the SDK yourself
 
--   **Make sure your system has the following dependencies**: git, GCC (with c++ support), binutils, GMP (libgmp-dev), MPFR (libmpfr-dev), MPC (libmpc-dev), boost-program-options, wget. Install them with your system's package manager if not.
+-   **Make sure your system has the following dependencies**: git, GCC (with c++ support), binutils, GMP (libgmp-dev), MPFR (libmpfr-dev), MPC (libmpc-dev), boost-program-options, openssl-dev, wget. Install them with your system's package manager if not.
 
 #### Option 2: Get the Ndless SDK Docker image
 
@@ -39,7 +39,7 @@ Building and installing the toolchain and the SDK
 
 `git clone `[`git://github.com/ndless-nspire/Ndless.git`]
 
--   '''Run the SDK's *build\_toolchain.sh* '''script that will download and build a complete ARM toolchain compatible with Ndless, and install it &lt;(edit the `PREFIX` variable at the beginning of the script to change the install location). You don't need to be root for this.
+-   **Run the SDK's *build\_toolchain.sh* script** that will download and build a complete ARM toolchain compatible with Ndless, and install it &lt;(edit the `PREFIX` variable at the beginning of the script to change the install location). You don't need to be root for this.
 
 ```bash
 cd ndless-sdk/toolchain/
@@ -78,7 +78,7 @@ As a convention for the next chapters, lines starting with `$` are commands you 
 Ndless comes with sample programs in the *samples/* directory of the Ndless SDK. We will try to build the C Hello World. Change the current directory of the console:
 
 ```bash
-$ cd "`<my_ndless_sdk_copy>`/ndless-sdk/samples/helloworld-sdl"
+$ cd "<my_ndless_sdk_copy>/ndless-sdk/samples/helloworld-sdl"
 ```
 
 Ndless programs are built with *GNU Make*, which is run with the command `make`. So let's *make* the program:
@@ -112,7 +112,7 @@ cd "<your directory path>"
 nspire-tools new <name>
 ```
 
-where <name> is your program name. This will create a Makefile to build *<program>.tns*
+where `<name>` is your program name. This will create a Makefile to build the tns file.
 
 -   Create a new .c file and edit your program
 -   Run `make` to build it

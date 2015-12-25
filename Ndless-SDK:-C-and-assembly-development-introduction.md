@@ -1,3 +1,6 @@
+_This is a backup of the original hackspire wiki page_
+***
+
 This tutorial describes how to set up an environment and use the Ndless SDK to write native Ndless-compatible programs for the TI-Nspire.
 
 Setting up a development environment

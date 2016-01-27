@@ -37,7 +37,7 @@ Building and installing the toolchain and the SDK
 
 -   **Get the latest code from [GitHub]**
 
-`git clone `[`git://github.com/ndless-nspire/Ndless.git`]
+`git clone --recursive https://github.com/ndless-nspire/Ndless.git`
 
 -   **Run the SDK's *build\_toolchain.sh* script** that will download and build a complete ARM toolchain compatible with Ndless, and install it &lt;(edit the `PREFIX` variable at the beginning of the script to change the install location). You don't need to be root for this.
 

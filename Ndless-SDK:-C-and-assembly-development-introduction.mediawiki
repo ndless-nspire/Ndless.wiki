@@ -16,7 +16,7 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 * MinGW and MSYS do not work correctly, so install Cygwin (32bit, x86).
 * Install the following dependencies: php (5.6+), libboost-devel, libboost_program_options*, binutils, gcc-core, gcc-g++, git, mpfr, mpfr-devel, gmp, libgmp-devel, libmpc3, libmpc-devel, make, zlib-devel, wget
 ====Windows Subsystem for Linux====
-* You can also use the Windows Subsystem for Linux. In this case, follow the instructions [[#On Linux distros|here]].
+* You can also use the Windows Subsystem for Linux. In this case, follow the instructions [[Ndless SDK: C and assembly development introduction#On_Linux_distros|here]].
 
 ==Build and install toolchain and SDK==
 *'''Get the latest code from [https://github.com/ndless-nspire/Ndless GitHub]'''

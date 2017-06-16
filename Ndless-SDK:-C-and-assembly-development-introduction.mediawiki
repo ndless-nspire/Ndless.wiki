@@ -14,13 +14,12 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 ===On Windows===
 * MinGW and MSYS do not work correctly, so install Cygwin (32bit, x86).
 * Install the following dependencies: php (5.6+), libboost-devel, libboost_program_options*, binutils, gcc-core, gcc-g++, git, mpfr, mpfr-devel, gmp, libgmp-devel, libmpc3, libmpc-devel, make, zlib-devel, wget
-* Download or git clone the ndless repo from GitHub.
-* Extract the zip and go to the ndless-master/ndless-sdk/toolchain folder
-* Fix the few symlinks, for instance zehn.h in the ndless-sdk/tools/genzehn folder, which has to be deleted then copied there from ndless-sdk/include (and if you intend to rebuild Ndless, utils.c from the resources folder into the different installers folders)
 
 ==Build and install toolchain and SDK==
 *'''Get the latest code from [https://github.com/ndless-nspire/Ndless GitHub]'''
  git clone --recursive https://github.com/ndless-nspire/Ndless.git
+
+* On Windows, fix the few symlinks, for instance zehn.h in the ndless-sdk/tools/genzehn folder, which has to be deleted then copied there from ndless-sdk/include (and if you intend to rebuild Ndless, utils.c from the resources folder into the different installers folders)
 
 * '''Run the SDK's ''build_toolchain.sh'' '''script that will download and build a complete ARM toolchain compatible with Ndless, and install it <(edit the <tt>PREFIX</tt> variable at the beginning of the script to change the install location). You don't need to be root for this.
  cd ndless-sdk/toolchain/

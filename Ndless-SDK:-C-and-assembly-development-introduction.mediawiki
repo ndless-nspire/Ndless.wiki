@@ -16,7 +16,7 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 * Install the following dependencies: php (5.6+), libboost-devel, libboost_program_options*, binutils, gcc-core, gcc-g++, git, mpfr, mpfr-devel, gmp, libgmp-devel, libmpc3, libmpc-devel, make, zlib-devel, wget
 * Download or git clone the ndless repo from GitHub.
 * Extract the zip and go to the ndless-master/ndless-sdk/toolchain folder
-* Fix the few symlinks, for instance genzehn/zehn.h in the genzehn folder, which has to be deleted then copied there from ndless-sdk/include (and if you intend to rebuild Ndless, utils.c from the resources folder into the different installers folders)
+* Fix the few symlinks, for instance zehn.h in the ndless-sdk/tools/genzehn folder, which has to be deleted then copied there from ndless-sdk/include (and if you intend to rebuild Ndless, utils.c from the resources folder into the different installers folders)
 
 ==Build and install toolchain and SDK==
 *'''Get the latest code from [https://github.com/ndless-nspire/Ndless GitHub]'''

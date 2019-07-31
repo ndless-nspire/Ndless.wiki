@@ -16,6 +16,8 @@ The structure of the update files, and the update files in general has changed. 
 * **TI-Nspire.img**
   * Seems to be the main OS image file (around 8.2mb)
   * Unknown format
+* **TI-Nspire.dat**
+  * Some kind of metadata file for the .img
 * **TI-Nspire.hdr**
   * Unknown format/purpose
 * **TI-Nspire.rdh**

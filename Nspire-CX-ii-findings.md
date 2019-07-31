@@ -5,12 +5,14 @@ The structure of the update files, and the update files in general has changed. 
 
 * **bootloader.img**
   * Unknown format
+  * Could be "boot1"? 
 * **installer.img**
   * Opens with 7zip, reveals an "image.bin" file
   * This file opens up into a bunch of .ldf files, not sure what they are.
   * Purpose largely unknown.
 * **osloader.img**
   * Unknown format/purpose
+  * Could be "boot2"?
 * **osloader.dat**
   * Some kind of metadata file for the .img
 * **TI-Nspire.img**

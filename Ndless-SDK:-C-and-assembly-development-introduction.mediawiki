@@ -32,6 +32,7 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 Running the script again will continue from the last successful step (not redownloading everything for instance). At the end of a successful build you should see <tt>Done!</tt>. Alternatively you can verify the build using <tt>echo $?</tt>. <tt>0</tt> indicates success.
 * Now '''add the following folders to your PATH environment variable'''. On linux, <tt>~/.bash_profile</tt> should be a good place for this, just add something like this to it:
  export PATH="[path_to_ndless]/ndless-sdk/toolchain/install/bin:[path_to_ndless]/ndless-sdk/bin:${PATH}"
+You can find out the [path_to_ndless] by executing ''pwd'' in the Ndless directory
 * '''Build Ndless and the SDK''', in the top level of the repository, run:
  make
 

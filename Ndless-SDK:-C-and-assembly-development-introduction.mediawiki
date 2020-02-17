@@ -6,7 +6,7 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 ==Install dependencies==
 ===On Linux distros===
 * '''Make sure your system has the following dependencies''': git, GCC (with c++ support), binutils, GMP (libgmp-dev), MPFR (libmpfr-dev), MPC (libmpc-dev), zlib, boost-program-options, wget. Install them with your system's package manager if not. via '''
- sudo apt install g++ git libbinutils libgmp-dev libmpfr-dev libmpc-dev zlib1g-dev libboost-program-options-dev wget python-dev python2.7 texinfo -y
+ sudo apt install g++ git libbinutils libgmp-dev libmpfr-dev libmpc-dev zlib1g-dev libboost-program-options-dev wget python-dev python2.7 texinfo gcc-arm-none-eabi php-dev -y
 
 ===On Mac OS X===
 * TODO

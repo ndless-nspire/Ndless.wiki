@@ -9,7 +9,7 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 
 ===On Mac OS X===
 * TODO
-* '''Make sure your system has the following dependencies''': git, GCC (with c++ support), binutils, GMP, MPFR, MPC, boost-program-options, zlib, wget. Install them with your system's package manager if not, for example brew.
+* '''Make sure your system has the following dependencies''': git, GCC (with c++ support), binutils, GMP, MPFR, MPC, boost-program-options, zlib, wget, texinfo, python3-dev. Install them with your system's package manager if not, for example brew.
 
 ===On Windows===
 ====Cygwin====

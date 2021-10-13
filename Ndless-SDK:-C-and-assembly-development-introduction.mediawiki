@@ -5,11 +5,13 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 
 ==Install dependencies==
 ===On Linux distros===
-* '''Make sure your system has the following dependencies''': git, GCC (with c++ support), binutils, GMP (libgmp-dev), MPFR (libmpfr-dev), MPC (libmpc-dev), zlib, boost-program-options, wget. Install them with your system's package manager if not.
+* '''Make sure your system has the following dependencies:''' binutils, boost-program-options, GCC (with C++ support), git, GMP, MPC, MPFR, python3, texinfo, wget, and zlib. Install them with your system's package manager if not.
+For example, on Debian 11: <tt>sudo apt install binutils g++ gcc git libboost-program-options-dev libgmp-dev libmpc-dev libmpfr-dev libtool-bin python3-dev texinfo wget zlib1g-dev</tt>
 
 ===On Mac OS X===
-* TODO
-* '''Make sure your system has the following dependencies''': git, GCC (with c++ support), binutils, GMP, MPFR, MPC, boost-program-options, zlib, wget, texinfo, python3-dev. Install them with your system's package manager if not, for example brew.
+* '''Make sure you have Xcode Command Line Utilities installed:''' <code>xcode-select --install</code>
+* '''Make sure your system has the following dependencies:''' binutils, boost-program-options, GCC (with C++ support), git, GMP, MPC, MPFR, python3, wget, and zlib. Install them with your system's package manager if not.
+For example, with [https://brew.sh/ brew]: <tt>brew install binutils boost gcc git gmp libmpc mpfr python wget zlib</tt>
 
 ===On Windows===
 ====Cygwin====
@@ -29,7 +31,8 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
  ./build_toolchain.sh
 
 Running the script again will continue from the last successful step (not redownloading everything for instance). At the end of a successful build you should see <tt>Done!</tt>. Alternatively you can verify the build using <tt>echo $?</tt>. <tt>0</tt> indicates success.
-* Now '''add the following folders to your PATH environment variable'''. On Linux, if you use bash, <tt>~/.bash_profile</tt> should be a good place for this (for zsh, it would be ~/.zshrc), just add something like this to it:
+* Now '''add the following folders to your PATH environment variable'''. The toolchain build script will remind you to do this.
+On Linux, if you use bash, <tt>~/.bash_profile</tt> should be a good place for this (for zsh, it would be ~/.zshrc), just add something like this to it:
  export PATH="[path_to_ndless]/ndless-sdk/toolchain/install/bin:[path_to_ndless]/ndless-sdk/bin:${PATH}"
 ...or if you use fish-shell, add this following line to <tt>~/.config/fish/config.fish</tt>:
 ```

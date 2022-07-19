@@ -6,12 +6,14 @@ This tutorial describes how to set up an environment and use the Ndless SDK to w
 ==Install dependencies==
 ===On Linux distros===
 * '''Make sure your system has the following dependencies:''' binutils, boost-program-options, GCC (with C++ support), git, GMP, MPC, MPFR, python3, texinfo, wget, and zlib. Install them with your system's package manager if not.
-For example, on Debian 11: <tt>sudo apt install binutils g++ gcc git libboost-program-options-dev libgmp-dev libmpc-dev libmpfr-dev libtool-bin python3-dev texinfo wget zlib1g-dev</tt>
+For example, on Debian 11:
+<pre>sudo apt install binutils g++ gcc git libboost-program-options-dev libgmp-dev libmpc-dev libmpfr-dev libtool-bin python3-dev texinfo wget zlib1g-dev</pre>
 
 ===On Mac OS X===
 * '''Make sure you have Xcode Command Line Utilities installed:''' <code>xcode-select --install</code>
 * '''Make sure your system has the following dependencies:''' binutils, boost-program-options, GCC (with C++ support), git, GMP, MPC, MPFR, python3, wget, and zlib. Install them with your system's package manager if not.
-For example, with [https://brew.sh/ brew]: <tt>brew install binutils boost gcc git gmp libmpc mpfr python wget zlib</tt>
+For example, with [https://brew.sh/ brew]:
+<pre>brew install binutils boost gcc git gmp libmpc mpfr python wget zlib</pre>
 
 ===On Windows===
 ====Cygwin====
@@ -45,7 +47,7 @@ You can find out the [path_to_ndless] by executing ''pwd'' in the Ndless directo
 
 ===Verifying the installation===
 *Open a console, and run:
- $ nspire-gcc
+ nspire-gcc
 If everything has been set up correctly you should see something similar to:
  arm-none-eabi-gcc: fatal error: no input files
  compilation terminated.
@@ -55,9 +57,9 @@ As a convention for the next chapters, lines starting with <tt>$</tt> are comman
 ===Your first build===
 Ndless comes with sample programs in the ''samples/'' directory of the Ndless SDK. We will try to build the C Hello World.
 Change the current directory of the console:
- $ cd "<my_ndless_sdk_copy>/ndless-sdk/samples/helloworld-sdl"
+ cd "<my_ndless_sdk_copy>/ndless-sdk/samples/helloworld-sdl"
 Ndless programs are built with ''GNU Make'', which is run with the command <tt>make</tt>. So let's ''make'' the program:
- $ make
+ make
  nspire-gcc -Wall -W -marm -Os -c hello-sdl.c
  mkdir -p .
  nspire-ld hello-sdl.o -o ./helloworld-sdl.elf 

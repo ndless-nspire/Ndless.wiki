@@ -16,10 +16,13 @@ For example, with [https://brew.sh/ brew]:
 <pre>brew install binutils boost gcc git gmp libmpc mpfr python wget zlib</pre>
 
 ===On Windows===
+
+MinGW and MSYS do not work correctly, so use WSL or install Cygwin (32bit, x86). WSL is closer to a real Linux environment and likely easier to set up.
+
 ====Cygwin====
-* MinGW and MSYS do not work correctly, so install Cygwin (32bit, x86).
 * Install the following dependencies: php (5.6+), libboost-devel, libboost_program_options*, binutils, gcc-core, gcc-g++, git, mpfr, mpfr-devel, gmp, libgmp-devel, libmpc3, libmpc-devel, make, zlib-devel, wget
-====Windows Subsystem for Linux====
+
+====Windows Subsystem for Linux (WSL) ====
 * You can also use the Windows Subsystem for Linux. In this case, follow the instructions in the Linux section.
 
 ==Build and install toolchain and SDK==
